@@ -1,7 +1,7 @@
 function Hero() {
   return (
     <div className="relative">
-      <img src="images/bg-tablet-pattern.svg" alt="" className=" max-w-lg absolute -top-30 -right-10 -z-10" />
+      <img src="images/bg-tablet-pattern.svg" alt="" className="w-full -top-50 md:max-w-lg absolute md:-top-30 md:-right-10  -z-10" />
       <section className="flex flex-col-reverse md:flex-row items-center max-w-9/10 mx-auto px-1 py-20 gap-10">
         {/* Text */}
         <div className="text-center md:text-left w-full md:w-3/7">
