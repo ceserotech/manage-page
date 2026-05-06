@@ -21,7 +21,7 @@ function Hero() {
 
         {/* Image */}
         <div className="text-center w-full  md:w-3/6 p-0">
-          <img src="public\images\illustration-intro.svg" alt="" className="block ml-auto w-full md:w-4/6 m-0" />
+          <img src="/images/illustration-intro.svg" alt="" className="block ml-auto w-full md:w-4/6 m-0" />
         </div>
         
       </section>
